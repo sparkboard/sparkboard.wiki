@@ -1,5 +1,3 @@
-_Added September 22, 2018_
-
 Video fields can be added to projects from the **Fields** section of the **Settings** page. You may optionally specify that the video field should be displayed in the project card view. By default, fields are only visible in the project detail view.
 
 Currently, video fields only support YouTube links.
