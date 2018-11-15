@@ -6,6 +6,8 @@ To get started, an admin will need to add a link list field in the **Fields** se
 
 ![link-list-add](https://user-images.githubusercontent.com/165223/48556349-05a9c600-e8e4-11e8-9a0f-84fcd3fe85d7.gif)
 
+Currently, link list fields are always displayed at the end of the fields list. This will change in the future when all field types are upgraded to a new format.
+
 ### Using a link list field (project owners)
 
 Anyone with permission to edit a project can add, edit, and remove links in a link list field. 
